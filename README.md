@@ -1,16 +1,27 @@
-## Hi there 👋
+## **KijandeABC123**
 
-<!--
-**kijandeABC123/KijandeABC123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+>Turning curiosity into code,one project at a time.
+ 
+## **My Mission**
+I am a programming student at International Youth Fellowship located in Nairobi,very focused on mastering the fundamentals of programming while creating projects that make a real impact. 
 
-Here are some ideas to get you started:
+##**What I'm learning**
+- Git and GitHub
+- HTMLand css
+- Cybersecurity fundermentals
+- JavaScrip
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## **Project In Progress**
+- GitHub Profile  Development 
+- Cybersecurity Practice Labs
+
+## **Goals**
+- Contribute to open-source software.
+- Grow as a Cybersecurity profession.
+ 
+##**Fun Fact**
+- I enjoy learning new technologies.
+
+##**Connect With Me**
+ - Email:[Kijandelefty@gmail.com]
+ - LinkedIn:[github.com/Kijandelefty-debug]
